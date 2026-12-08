@@ -5,6 +5,8 @@
 #   A „napi” számok az előző jelentés óta eltelt időre vonatkoznak (a két pillanatkép különbsége), így
 #   a hirdetési fiók eltérő időzónája nem torzít. Az első napon a napi szám = a halmozott szám.
 # Használat:  python3 jelentes.py [ÉÉÉÉ-HH-NN]      (alapértelmezés: a legfrissebb adatfájl)
+# Frissítve: 2026-12-08 – a „ThruPlay jelentésenként” grafikon és a napszak külön oldalra került, a javaslatok saját oldalon
+#   (az 1. oldal és a javaslatoldal kicsúszott a második naptól).
 # Függőség:   python playwright + Chromium (a PDF nyomtatásához)
 
 import json, sys, os, glob, html, datetime, asyncio
@@ -267,7 +269,8 @@ def epit(d, p, snaps):
                 break
             tp.append((x['datum'][5:].replace('-', '.') + '.', x['osszesen']['thruplay'] - (prev['osszesen']['thruplay'] if prev else 0)))
             prev = x
-        s.append(f'<h3>ThruPlay jelentésenként</h3>{hbar([(a, b, None) for a, b in tp[-12:]], color=C["s1"])}')
+        tp_chart = f'<h2>ThruPlay jelentésenként</h2><p class="note">Az előző jelentés óta szerzett ThruPlay-megtekintések (az utolsó 12 jelentés).</p>{hbar([(a, b, None) for a, b in tp[-12:]], color=C["s1"])}'
+    tp_chart = locals().get('tp_chart', '')
     off = d.get('fiok_ido_eltolas_ora', 0)
     hrs = [0] * 24
     for r in d.get('orak_fiokido', []):
@@ -325,7 +328,9 @@ def epit(d, p, snaps):
     s.append('<p class="note">A megyénkénti elérés összege kissé nagyobb lehet az összesítettnél, mert aki több megyében is járt, mindegyikben számít.</p></section>')
 
     # 4. oldal – (napszak) + javaslatok
-    s.append('<section class="page">' + (napszak if len(snaps) > 1 else ''))
+    if len(snaps) > 1:
+        s.append('<section class="page">' + tp_chart + napszak + '</section>')
+    s.append('<section class="page">')
     s.append('<h2>Javaslatok</h2>')
     for j in d.get('javaslatok', []):
         s.append(f'<div class="rec"><b>{esc(j["cim"])}</b><br>{esc(j["szoveg"])}</div>')
