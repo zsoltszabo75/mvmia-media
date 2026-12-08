@@ -1,0 +1,6 @@
+# mvmia-media – figyelmen kívül hagyott fájlok
+# Frissítve: 2026.12.08. – létrehozva; a macOS Finder rejtett .DS_Store fájljai ne kerüljenek a repóba
+
+# macOS
+.DS_Store
+._*
