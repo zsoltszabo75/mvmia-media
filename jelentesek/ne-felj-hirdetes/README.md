@@ -3,10 +3,22 @@
 Készült: 2026.12.07. – az MVMIA „Ne félj!” novellapályázatának kiírásvideó-hirdetéséről minden este
 (romániai idő szerint kb. 20:00-kor) részletes PDF-jelentés készül grafikonokkal és javaslatokkal.
 Frissítve: 2026.12.08. – új `kuratorium/` mappa a rendkívüli, kuratóriumi jelentéseknek (a napi sort nem érinti).
+Frissítve: 2026.12.08. – 20:41-től a hirdetés új bejegyzést népszerűsít (lásd lent: „Hirdetett bejegyzés”).
 
 - Kampány: **Ne félj! – kiírásvideó – 2026. december** (id 52846225817254), hirdetési fiók 1411904215722451
 - Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 247 lej (≈ 300 lej áfával)
 - Futás: 2026.12.07. – 2026.12.31. (januárban rövid emlékeztető kör a jan. 15-i határidő előtt, külön kerettel)
+
+### Hirdetett bejegyzés
+
+| Időszak | Bejegyzés | Videó |
+|---|---|---|
+| 2026.12.07. 13:50 – 12.08. 20:41 | a 2026.11.13-i kiírás-bejegyzés (id 1127779367096044_122134480959393231) | MVMIA_kiiras_v2.mp4, 76 mp |
+| 2026.12.08. 20:41-től | 9. poszt, 2026.12.08. 20:36 (id 1127779367096044_122138921577393231), a tudnivalók az első hozzászólásban | MVMIA_kiiras_v3_hirdetes.mp4, 80,4 mp: az első 7 mp-ben a fődíj és a határidő |
+
+A csere után a Meta újra jóváhagyja a hirdetést, és a tanulási szakasz újraindul: a 12.09-i és az azt követő jelentések
+ezt vegyék figyelembe (a lejátszási arányok a hosszabb videó miatt sem hasonlíthatók közvetlenül a 12.07–08-ihoz).
+A kampányszintű, halmozott számok folytatólagosak; a videó hossza a JSON `kampany.video_hossz_mp` mezőjében 80.4 legyen.
 
 ## Mappák
 
