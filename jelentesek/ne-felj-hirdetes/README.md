@@ -2,6 +2,7 @@
 
 Készült: 2026.12.07. – az MVMIA „Ne félj!” novellapályázatának kiírásvideó-hirdetéséről minden este
 (romániai idő szerint kb. 20:00-kor) részletes PDF-jelentés készül grafikonokkal és javaslatokkal.
+Frissítve: 2026.12.08. – új `kuratorium/` mappa a rendkívüli, kuratóriumi jelentéseknek (a napi sort nem érinti).
 
 - Kampány: **Ne félj! – kiírásvideó – 2026. december** (id 52846225817254), hirdetési fiók 1411904215722451
 - Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 247 lej (≈ 300 lej áfával)
@@ -35,3 +36,8 @@ fiók időzónája (10 órával a romániai idő mögött) nem torzít.
 3. **PDF**: `python3 eszkoz/jelentes.py` (Python Playwright + Chromium kell hozzá).
 4. Commit + push a `main` ágra, majd rövid üzenet Zsoltinak a legfontosabb számokkal és a PDF-fel;
    emlékeztetni kell, hogy a GitHub Desktopban pulloljon.
+
+## Rendkívüli (kuratóriumi) jelentés
+
+A `kuratorium/` mappában vannak a kérésre, napközben készült jelentések (lásd `kuratorium/README.md`).
+A napi esti jelentés ezeket **nem** használja és nem módosítja: az adatfájl csak az `adatok/` mappából olvas.
