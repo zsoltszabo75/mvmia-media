@@ -1,0 +1,428 @@
+{
+  "datum": "2026-12-09",
+  "rogzitve": "2026-12-09 19:45 (romániai idő)",
+  "megjegyzes_adat": "A Hirdetéskezelő kampány-összesítője a kampány kezdetétől a rögzítés pillanatáig (halmozott adatok). A hirdetés 2026.12.07-én kb. 13:50-kor kezdett megjelenni; 2026.12.08. 20:41-től az új, 80,4 mp-es nyitóképes videót (9. poszt) népszerűsíti, ezért a 12.09-i napi lejátszási arányok nem hasonlíthatók közvetlenül a korábbiakhoz. A bontásokban a „Kategóriába nem sorolt” nemű sorok (16 megjelenés) és a ThruPlay attribúciós eltérése (1345 vs. 1351) miatt az összegek kicsit eltérhetnek az összesítőtől.",
+  "kampany": {
+    "nev": "Ne félj! – kiírásvideó – 2026. december",
+    "kampany_id": "52846225817254",
+    "fiok_id": "1411904215722451",
+    "hirdetessorozat": "Erdély, 15 megye – magyar nyelv – 18+",
+    "hirdetes": "Ne félj! – kiírásvideó (meglévő bejegyzés; 12.08. 20:41-től a 9. poszt, 80,4 mp-es nyitóképes videó)",
+    "cel": "ThruPlay (videómegtekintés)",
+    "licit": "Legnagyobb mennyiség",
+    "koltsegkeret_lej": 247.0,
+    "koltsegkeret_megjegyzes": "teljes időtartamra, áfa nélkül (≈ 300 lej áfával)",
+    "kezdes": "2026-12-07",
+    "vege": "2026-12-31",
+    "video_hossz_mp": 80.4
+  },
+  "osszesen": {
+    "eleres": 5045,
+    "megjelenesek": 7361,
+    "gyakorisag": 1.46,
+    "koltes": 22.69,
+    "cpm": 3.08,
+    "lejatszasok": 7067,
+    "lejatszas_3mp": 4989,
+    "lejatszas_2mp_folyamatos": 3420,
+    "thruplay": 1351,
+    "p25": 910,
+    "p50": 333,
+    "p75": 195,
+    "p95": 125,
+    "p100": 95,
+    "oldalaktivitas": 5022,
+    "reakciok": 30,
+    "hozzaszolasok": 0,
+    "megosztasok": 3,
+    "mentesek": 0,
+    "kattintasok_osszes": 92,
+    "ctr_osszes": 1.25,
+    "hivatkozas_kattintas": 0
+  },
+  "megyek": [
+    {
+      "nev": "Harghita",
+      "megjelenesek": 2322,
+      "eleres": 1520,
+      "koltes": 6.73,
+      "lejatszas_3mp": 1542
+    },
+    {
+      "nev": "Mureș",
+      "megjelenesek": 1103,
+      "eleres": 759,
+      "koltes": 3.4,
+      "lejatszas_3mp": 758
+    },
+    {
+      "nev": "Covasna",
+      "megjelenesek": 1010,
+      "eleres": 668,
+      "koltes": 3.05,
+      "lejatszas_3mp": 689
+    },
+    {
+      "nev": "Bihor",
+      "megjelenesek": 918,
+      "eleres": 605,
+      "koltes": 2.81,
+      "lejatszas_3mp": 599
+    },
+    {
+      "nev": "Satu Mare",
+      "megjelenesek": 712,
+      "eleres": 502,
+      "koltes": 2.15,
+      "lejatszas_3mp": 504
+    },
+    {
+      "nev": "Cluj",
+      "megjelenesek": 421,
+      "eleres": 288,
+      "koltes": 1.35,
+      "lejatszas_3mp": 272
+    },
+    {
+      "nev": "Sălaj",
+      "megjelenesek": 308,
+      "eleres": 205,
+      "koltes": 0.95,
+      "lejatszas_3mp": 213
+    },
+    {
+      "nev": "Brașov",
+      "megjelenesek": 136,
+      "eleres": 97,
+      "koltes": 0.52,
+      "lejatszas_3mp": 83
+    },
+    {
+      "nev": "Arad",
+      "megjelenesek": 121,
+      "eleres": 83,
+      "koltes": 0.36,
+      "lejatszas_3mp": 83
+    },
+    {
+      "nev": "Maramureș",
+      "megjelenesek": 115,
+      "eleres": 79,
+      "koltes": 0.4,
+      "lejatszas_3mp": 80
+    },
+    {
+      "nev": "Timiș",
+      "megjelenesek": 70,
+      "eleres": 53,
+      "koltes": 0.28,
+      "lejatszas_3mp": 51
+    },
+    {
+      "nev": "Hunedoara",
+      "megjelenesek": 42,
+      "eleres": 30,
+      "koltes": 0.19,
+      "lejatszas_3mp": 33
+    },
+    {
+      "nev": "Alba",
+      "megjelenesek": 36,
+      "eleres": 29,
+      "koltes": 0.14,
+      "lejatszas_3mp": 24
+    },
+    {
+      "nev": "Bistrița-Năsăud",
+      "megjelenesek": 24,
+      "eleres": 20,
+      "koltes": 0.11,
+      "lejatszas_3mp": 17
+    },
+    {
+      "nev": "Sibiu",
+      "megjelenesek": 23,
+      "eleres": 16,
+      "koltes": 0.12,
+      "lejatszas_3mp": 18
+    }
+  ],
+  "kor_nem": [
+    {
+      "kor": "18–24",
+      "nem": "Nő",
+      "megjelenesek": 8,
+      "eleres": 5,
+      "thruplay": 2,
+      "koltes": 0.02
+    },
+    {
+      "kor": "18–24",
+      "nem": "Férfi",
+      "megjelenesek": 3,
+      "eleres": 2,
+      "thruplay": 0,
+      "koltes": 0.01
+    },
+    {
+      "kor": "25–34",
+      "nem": "Nő",
+      "megjelenesek": 32,
+      "eleres": 24,
+      "thruplay": 7,
+      "koltes": 0.07
+    },
+    {
+      "kor": "25–34",
+      "nem": "Férfi",
+      "megjelenesek": 13,
+      "eleres": 12,
+      "thruplay": 3,
+      "koltes": 0.02
+    },
+    {
+      "kor": "35–44",
+      "nem": "Nő",
+      "megjelenesek": 79,
+      "eleres": 59,
+      "thruplay": 9,
+      "koltes": 0.18
+    },
+    {
+      "kor": "35–44",
+      "nem": "Férfi",
+      "megjelenesek": 71,
+      "eleres": 57,
+      "thruplay": 8,
+      "koltes": 0.21
+    },
+    {
+      "kor": "45–54",
+      "nem": "Nő",
+      "megjelenesek": 237,
+      "eleres": 189,
+      "thruplay": 36,
+      "koltes": 0.76
+    },
+    {
+      "kor": "45–54",
+      "nem": "Férfi",
+      "megjelenesek": 217,
+      "eleres": 167,
+      "thruplay": 36,
+      "koltes": 0.82
+    },
+    {
+      "kor": "55–64",
+      "nem": "Nő",
+      "megjelenesek": 1157,
+      "eleres": 852,
+      "thruplay": 186,
+      "koltes": 3.08
+    },
+    {
+      "kor": "55–64",
+      "nem": "Férfi",
+      "megjelenesek": 473,
+      "eleres": 342,
+      "thruplay": 81,
+      "koltes": 1.56
+    },
+    {
+      "kor": "65+",
+      "nem": "Nő",
+      "megjelenesek": 4124,
+      "eleres": 2668,
+      "thruplay": 805,
+      "koltes": 12.86
+    },
+    {
+      "kor": "65+",
+      "nem": "Férfi",
+      "megjelenesek": 931,
+      "eleres": 621,
+      "thruplay": 172,
+      "koltes": 3.04
+    }
+  ],
+  "elhelyezes": [
+    {
+      "nev": "Facebook-hírfolyam (mobil)",
+      "megjelenesek": 4581,
+      "thruplay": 793,
+      "koltes": 12.63,
+      "p100": 41
+    },
+    {
+      "nev": "Facebook Reels",
+      "megjelenesek": 2370,
+      "thruplay": 461,
+      "koltes": 8.67,
+      "p100": 50
+    },
+    {
+      "nev": "Facebook-hírfolyam (asztali)",
+      "megjelenesek": 350,
+      "thruplay": 73,
+      "koltes": 1.16,
+      "p100": 4
+    },
+    {
+      "nev": "Egyéb (Marketplace, profil, Stories, Audience Network, in-stream)",
+      "megjelenesek": 60,
+      "thruplay": 18,
+      "koltes": 0.23,
+      "p100": 0
+    }
+  ],
+  "orak_fiokido": [
+    {
+      "ora": 0,
+      "megjelenesek": 229,
+      "koltes": 0.75
+    },
+    {
+      "ora": 1,
+      "megjelenesek": 217,
+      "koltes": 0.62
+    },
+    {
+      "ora": 2,
+      "megjelenesek": 260,
+      "koltes": 0.75
+    },
+    {
+      "ora": 3,
+      "megjelenesek": 281,
+      "koltes": 0.86
+    },
+    {
+      "ora": 4,
+      "megjelenesek": 670,
+      "koltes": 1.9
+    },
+    {
+      "ora": 5,
+      "megjelenesek": 331,
+      "koltes": 1.0
+    },
+    {
+      "ora": 6,
+      "megjelenesek": 318,
+      "koltes": 0.92
+    },
+    {
+      "ora": 7,
+      "megjelenesek": 443,
+      "koltes": 1.39
+    },
+    {
+      "ora": 8,
+      "megjelenesek": 495,
+      "koltes": 1.45
+    },
+    {
+      "ora": 9,
+      "megjelenesek": 451,
+      "koltes": 1.35
+    },
+    {
+      "ora": 10,
+      "megjelenesek": 320,
+      "koltes": 0.93
+    },
+    {
+      "ora": 11,
+      "megjelenesek": 426,
+      "koltes": 1.26
+    },
+    {
+      "ora": 12,
+      "megjelenesek": 380,
+      "koltes": 1.09
+    },
+    {
+      "ora": 13,
+      "megjelenesek": 152,
+      "koltes": 0.43
+    },
+    {
+      "ora": 14,
+      "megjelenesek": 91,
+      "koltes": 0.36
+    },
+    {
+      "ora": 15,
+      "megjelenesek": 86,
+      "koltes": 0.32
+    },
+    {
+      "ora": 16,
+      "megjelenesek": 116,
+      "koltes": 0.38
+    },
+    {
+      "ora": 17,
+      "megjelenesek": 92,
+      "koltes": 0.27
+    },
+    {
+      "ora": 18,
+      "megjelenesek": 119,
+      "koltes": 0.42
+    },
+    {
+      "ora": 19,
+      "megjelenesek": 175,
+      "koltes": 0.68
+    },
+    {
+      "ora": 20,
+      "megjelenesek": 366,
+      "koltes": 1.24
+    },
+    {
+      "ora": 21,
+      "megjelenesek": 521,
+      "koltes": 1.65
+    },
+    {
+      "ora": 22,
+      "megjelenesek": 499,
+      "koltes": 1.58
+    },
+    {
+      "ora": 23,
+      "megjelenesek": 323,
+      "koltes": 1.09
+    }
+  ],
+  "fiok_ido_eltolas_ora": 10,
+  "osszefoglalo": "Első nap az új, nyitóképes videóval: tegnap este óta 1694 új ember (összesen 5045) és 537 új ThruPlay (összesen 1351). Egy ThruPlay 0,016 helyett 0,018 lejbe került – a csere utáni újratanulásnál ez várható –, a költés viszont pontosan az egyenletes ütemet követi (+9,82 lej, összesen 22,69 lej a 247-ből). A Reels a napi megjelenések 25%-át kapta (eddig 38%), a megyék sorrendje nem változott. A 45 év alattiak aránya 3,4%-ról 2,8%-ra csökkent; 7 új reakció jött (összesen 30), hozzászólás továbbra sincs.",
+  "javaslatok": [
+    {
+      "cim": "Költés: terv szerint – a tanulási szakaszt hagyjuk végigfutni",
+      "szoveg": "Az elmúlt kb. 24 órában 9,82 lej fogyott (a teljes keret egyenletes napi üteme 9,88 lej). A maradék 224,31 lej a december 10–31. közötti 22 napra napi 10,20 lejt jelent. A tegnap esti hirdetéscsere óta a Meta újratanul, ezért pár napig ne módosítsunk a meglévő hirdetéssorozaton – a ThruPlay-ár enyhe emelkedése (0,018 lej) ebben a szakaszban természetes."
+    },
+    {
+      "cim": "A fiatalok aránya tovább csökkent – holnap érdemes dönteni",
+      "szoveg": "A 45 év alattiak részesedése az összes megjelenésből 3,4%-ról 2,8%-ra esett, a mai napon csak 2,0% volt; a 65 év feletti nők adják a megjelenések 56,1%-át. A szélesedés tehát nem indult el magától. Holnap (csütörtök) javaslom elindítani egy kis, külön hirdetéssorozatot (pl. 30–40 lej) 18–44 évesekre, ugyanezzel a videóval – ez a meglévőt nem indítja újra. A 14–17 éveseket továbbra is iskolákon, magyartanárokon és ifjúsági szervezeteken keresztül érdemes elérni."
+    },
+    {
+      "cim": "Az új videót 2–3 nap után érdemes megítélni",
+      "szoveg": "Ma 2077 ember nézte legalább 3 másodpercig a videót, vagyis a nyitókép miatt ők mind látták a fődíjat és a határidőt – ez a csere legfőbb haszna. A hosszabb (80,4 mp) videón a végéig kevesebben jutnak el (a napi 3178 megjelenésből 16 teljes lejátszás), de ez az új szerkezetnél kevésbé fontos. Hétvégéig figyeljük a ThruPlay árát: ha 0,02 lej fölé menne, akkor érdemes elgondolkodni egy rövidebb (30–40 mp-es) vágáson."
+    },
+    {
+      "cim": "Reels helyett most a hírfolyam visz – a januári álló vágás ráér",
+      "szoveg": "Ma a mobil hírfolyamban egy ThruPlay 0,017 lejbe került, a Reelsben 0,023 lejbe, és a rendszer ennek megfelelően a mai megjelenések 71%-át a mobil hírfolyamba tette. A tegnap javasolt álló (9:16) vágás így kevésbé sürgős; elég a januári emlékeztető körre elkészíteni, ha addigra is lesz rá idő."
+    },
+    {
+      "cim": "Hozzászólás még mindig nincs – az első kommentet érdemes élővé tenni",
+      "szoveg": "Az új bejegyzés első hozzászólásában ott vannak a tudnivalók, de a hirdetésből még senki nem kommentelt. Ha ezt a kommentet kitűzitek, és kiegészítitek egy egyszerű kérdéssel (pl. „Kinek küldenéd tovább a felhívást?”), az ismerősök megjelölése a 65+ közönségnél is működhet – ők gyakran az unokáiknak, ismerős fiataloknak továbbítanák."
+    },
+    {
+      "cim": "Januári emlékeztető: kb. 0,018 lejes ThruPlay-árral érdemes tervezni",
+      "szoveg": "A jelenlegi árral egy 50 lejes (áfa nélküli) januári kör nagyjából 2700 ThruPlay-t hozhat. Január 5–14. között, „További információ” gombbal a kiírás oldalára, és lehetőleg már 18–44 évesekre szűkítve, mert az idősebb közönséget a decemberi kör jól lefedi."
+    }
+  ]
+}
