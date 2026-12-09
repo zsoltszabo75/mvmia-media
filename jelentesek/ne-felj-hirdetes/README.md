@@ -4,10 +4,24 @@ Készült: 2026.12.07. – az MVMIA „Ne félj!” novellapályázatának kiír
 (romániai idő szerint kb. 20:00-kor) részletes PDF-jelentés készül grafikonokkal és javaslatokkal.
 Frissítve: 2026.12.08. – új `kuratorium/` mappa a rendkívüli, kuratóriumi jelentéseknek (a napi sort nem érinti).
 Frissítve: 2026.12.08. – 20:41-től a hirdetés új bejegyzést népszerűsít (lásd lent: „Hirdetett bejegyzés”).
+Frissítve: 2026.12.09. – új, második hirdetéssorozat a 18–44 éveseknek (30 lej, dec. 9. 20:03 – dec. 15. 18:59; lásd lent: „Hirdetéssorozatok”).
 
 - Kampány: **Ne félj! – kiírásvideó – 2026. december** (id 52846225817254), hirdetési fiók 1411904215722451
 - Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 247 lej (≈ 300 lej áfával)
 - Futás: 2026.12.07. – 2026.12.31. (januárban rövid emlékeztető kör a jan. 15-i határidő előtt, külön kerettel)
+
+### Hirdetéssorozatok
+
+| Hirdetéssorozat | Közönség | Költségkeret (élettartam, áfa nélkül) | Futás (romániai idő) |
+|---|---|---|---|
+| Erdély, 15 megye – magyar nyelv – 18+ | 18+, Advantage+ célközönség (a Meta a 65+ felé vitte) | 247 lej | 2026.12.07. 13:50 – 12.31. 23:59 |
+| Erdély, 15 megye – magyar nyelv – 18–44 (fiatalok) | 18–44, szigorú korhatár, minden nem, magyar nyelv, ugyanaz a 15 megye | 30 lej | 2026.12.09. 20:03 – 12.15. 18:59 |
+
+A második sorozat Zsolti kérésére indult 2026.12.09-én (a 12.09-i jelentés javaslata alapján), ugyanazzal a hirdetéssel
+(9. poszt, nyitóképes videó), és Instagram-elhelyezéseket is kapott. A Meta legalább kb. 5 lej/nap keretet kér, ezért
+30 lejjel csak dec. 15-ig futhat. A kampányszintű, halmozott számok mostantól a két sorozat összegei: a jelentésben a
+költés ütemét sorozatonként (a 247 lejes kerethez, illetve a 30 lejeshez) érdemes nézni, a kor szerinti bontásban pedig
+a 18–44 évesek arányát. A „Hirdetéssorozatok” fülön mindkét sor költését, eredményét és állapotát rögzítsük.
 
 ### Hirdetett bejegyzés
 
