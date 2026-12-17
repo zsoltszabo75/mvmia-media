@@ -5,6 +5,7 @@ Készült: 2026.12.07. – az MVMIA „Ne félj!” novellapályázatának kiír
 Frissítve: 2026.12.08. – új `kuratorium/` mappa a rendkívüli, kuratóriumi jelentéseknek (a napi sort nem érinti).
 Frissítve: 2026.12.08. – 20:41-től a hirdetés új bejegyzést népszerűsít (lásd lent: „Hirdetett bejegyzés”).
 Frissítve: 2026.12.09. – új, második hirdetéssorozat a 18–44 éveseknek (30 lej, dec. 9. 20:03 – dec. 15. 18:59; lásd lent: „Hirdetéssorozatok”).
+Frissítve: 2026.12.17. – a 18+ sorozatban 18:5x-tól egy második hirdetés is fut: a „B” változat világos nyitóképpel (lásd lent: „Hirdetett bejegyzés”).
 
 - Kampány: **Ne félj! – kiírásvideó – 2026. december** (id 52846225817254), hirdetési fiók 1411904215722451
 - Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 247 lej (≈ 300 lej áfával)
@@ -29,6 +30,12 @@ a 18–44 évesek arányát. A „Hirdetéssorozatok” fülön mindkét sor kö
 |---|---|---|
 | 2026.12.07. 13:50 – 12.08. 20:41 | a 2026.11.13-i kiírás-bejegyzés (id 1127779367096044_122134480959393231) | MVMIA_kiiras_v2.mp4, 76 mp |
 | 2026.12.08. 20:41-től | 9. poszt, 2026.12.08. 20:36 (id 1127779367096044_122138921577393231), a tudnivalók az első hozzászólásban | MVMIA_kiiras_v3_hirdetes.mp4, 80,4 mp: az első 7 mp-ben a fődíj és a határidő |
+
+| 2026.12.17. kb. 19:00-tól, a 18+ sorozatban az előző MELLETT | „Ne félj! – kiírásvideó B (világos nyitókép)” hirdetés (id 52848836339454), a Hirdetéskezelőben létrehozott, nem közzétett bejegyzés; szöveg = 9. poszt, de „Részletek és jelentkezési lap: info@mvmia.hu” a kitűzött hozzászólás helyett; Advantage+ kreatív korrekciók kikapcsolva (csak a „Releváns hozzászólások” maradt) | MVMIA_kiiras_v3b_hirdetes.mp4, 80,4 mp: az első 7 mp-ben világos nyitókép Tompa László arcképével, utána a hang és a kép azonos a v3-mal |
+
+A B változat a 12.17-i jelentés javaslatára került be (a 18+ sorozat gyakorisága 2,49). A két hirdetés ugyanabból a
+247 lejes keretből fut, a Meta osztja el őket. A 12.18-tól készülő jelentésekben érdemes a „Hirdetések” fülön a két
+hirdetést külön is összevetni (megjelenés, ThruPlay, egy ThruPlay ára), és ha az egyik egyértelműen jobb, javasolni.
 
 A csere után a Meta újra jóváhagyja a hirdetést, és a tanulási szakasz újraindul: a 12.09-i és az azt követő jelentések
 ezt vegyék figyelembe (a lejátszási arányok a hosszabb videó miatt sem hasonlíthatók közvetlenül a 12.07–08-ihoz).
