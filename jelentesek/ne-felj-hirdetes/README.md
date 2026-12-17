@@ -30,7 +30,6 @@ a 18–44 évesek arányát. A „Hirdetéssorozatok” fülön mindkét sor kö
 |---|---|---|
 | 2026.12.07. 13:50 – 12.08. 20:41 | a 2026.11.13-i kiírás-bejegyzés (id 1127779367096044_122134480959393231) | MVMIA_kiiras_v2.mp4, 76 mp |
 | 2026.12.08. 20:41-től | 9. poszt, 2026.12.08. 20:36 (id 1127779367096044_122138921577393231), a tudnivalók az első hozzászólásban | MVMIA_kiiras_v3_hirdetes.mp4, 80,4 mp: az első 7 mp-ben a fődíj és a határidő |
-
 | 2026.12.17. kb. 19:00-tól, a 18+ sorozatban az előző MELLETT | „Ne félj! – kiírásvideó B (világos nyitókép)” hirdetés (id 52848836339454), a Hirdetéskezelőben létrehozott, nem közzétett bejegyzés; szöveg = 9. poszt, de „Részletek és jelentkezési lap: info@mvmia.hu” a kitűzött hozzászólás helyett; Advantage+ kreatív korrekciók kikapcsolva (csak a „Releváns hozzászólások” maradt) | MVMIA_kiiras_v3b_hirdetes.mp4, 80,4 mp: az első 7 mp-ben világos nyitókép Tompa László arcképével, utána a hang és a kép azonos a v3-mal |
 
 A B változat a 12.17-i jelentés javaslatára került be (a 18+ sorozat gyakorisága 2,49). A két hirdetés ugyanabból a
