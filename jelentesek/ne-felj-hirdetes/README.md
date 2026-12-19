@@ -6,6 +6,7 @@ Frissítve: 2026.12.08. – új `kuratorium/` mappa a rendkívüli, kuratóriumi
 Frissítve: 2026.12.08. – 20:41-től a hirdetés új bejegyzést népszerűsít (lásd lent: „Hirdetett bejegyzés”).
 Frissítve: 2026.12.09. – új, második hirdetéssorozat a 18–44 éveseknek (30 lej, dec. 9. 20:03 – dec. 15. 18:59; lásd lent: „Hirdetéssorozatok”).
 Frissítve: 2026.12.17. – a 18+ sorozatban 18:5x-tól egy második hirdetés is fut: a „B” változat világos nyitóképpel (lásd lent: „Hirdetett bejegyzés”).
+Frissítve: 2026.12.19. – Zsolti döntései a 12.18-i jelentés javaslataira (lásd lent: „Döntések”).
 
 - Kampány: **Ne félj! – kiírásvideó – 2026. december** (id 52846225817254), hirdetési fiók 1411904215722451
 - Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 247 lej (≈ 300 lej áfával)
@@ -39,6 +40,13 @@ hirdetést külön is összevetni (megjelenés, ThruPlay, egy ThruPlay ára), é
 A csere után a Meta újra jóváhagyja a hirdetést, és a tanulási szakasz újraindul: a 12.09-i és az azt követő jelentések
 ezt vegyék figyelembe (a lejátszási arányok a hosszabb videó miatt sem hasonlíthatók közvetlenül a 12.07–08-ihoz).
 A kampányszintű, halmozott számok folytatólagosak; a videó hossza a JSON `kampany.video_hossz_mp` mezőjében 80.4 legyen.
+
+### Döntések
+
+| Dátum | Döntés (Zsolti) | Mit figyeljen a napi jelentés |
+|---|---|---|
+| 2026.12.19. | A 12.18-i 1. javaslat elfogadva: a B változat (világos nyitókép) marad a régi mellett, a régit nem állítjuk le, a Meta osztja el őket. A januári emlékeztető kör a B nyitóképével indul. | A két hirdetést továbbra is külön rögzítjük (JSON `hirdetesek` blokk, a „Hirdetések” fülről) és összevetjük; a régi leállítását csak akkor javasoljuk, ha a B tartósan és egyértelműen rosszabb lenne. |
+| 2026.12.19. | A 12.18-i 2. javaslat elfogadva: a 18+ sorozat decemberi keretéből 30–40 lejt átcsoportosítunk a januári emlékeztető rövid videójára (kb. 15–20 mp, álló, feliratos, B nyitóképpel – még el kell készíteni). A keret csökkentése a Hirdetéskezelőben még NEM történt meg. | A 18+ sorozat gyakoriságát (12.18-án 2,64) és a költési ütemet figyeljük; ha a gyakoriság eléri a 3-at, vagy a keret még nincs lejjebb véve, amikor a költés megközelíti a 247 − 40 = 207 lejt, a jelentés jelezze, hogy itt az ideje. Ha a „Hirdetéssorozatok” fülön a 18+ keret megváltozott, a JSON `kampany.koltsegkeret_lej` és `hirdetessorozatok[].koltsegkeret_lej` az új összeget kapja, és az összefoglaló mondja ki. A napi jelentés a kampányon semmit nem módosít. |
 
 ## Mappák
 
