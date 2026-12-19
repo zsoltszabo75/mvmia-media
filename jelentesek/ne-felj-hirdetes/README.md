@@ -7,16 +7,17 @@ Frissítve: 2026.12.08. – 20:41-től a hirdetés új bejegyzést népszerűsí
 Frissítve: 2026.12.09. – új, második hirdetéssorozat a 18–44 éveseknek (30 lej, dec. 9. 20:03 – dec. 15. 18:59; lásd lent: „Hirdetéssorozatok”).
 Frissítve: 2026.12.17. – a 18+ sorozatban 18:5x-tól egy második hirdetés is fut: a „B” változat világos nyitóképpel (lásd lent: „Hirdetett bejegyzés”).
 Frissítve: 2026.12.19. – Zsolti döntései a 12.18-i jelentés javaslataira (lásd lent: „Döntések”).
+Frissítve: 2026.12.19. 07:20 – a 18+ sorozat élettartam-kerete 247-ről 212 lejre csökkent (35 lej a januári körre marad).
 
 - Kampány: **Ne félj! – kiírásvideó – 2026. december** (id 52846225817254), hirdetési fiók 1411904215722451
-- Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 247 lej (≈ 300 lej áfával)
+- Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 212 lej (2026.12.19-ig 247 lej, ≈ 300 lej áfával; a feladat szövegében még 247 lej áll, de a 212 lej az érvényes)
 - Futás: 2026.12.07. – 2026.12.31. (januárban rövid emlékeztető kör a jan. 15-i határidő előtt, külön kerettel)
 
 ### Hirdetéssorozatok
 
 | Hirdetéssorozat | Közönség | Költségkeret (élettartam, áfa nélkül) | Futás (romániai idő) |
 |---|---|---|---|
-| Erdély, 15 megye – magyar nyelv – 18+ | 18+, Advantage+ célközönség (a Meta a 65+ felé vitte) | 247 lej | 2026.12.07. 13:50 – 12.31. 23:59 |
+| Erdély, 15 megye – magyar nyelv – 18+ | 18+, Advantage+ célközönség (a Meta a 65+ felé vitte) | 212 lej (2026.12.19. 07:20-ig 247 lej) | 2026.12.07. 13:50 – 12.31. 23:59 |
 | Erdély, 15 megye – magyar nyelv – 18–44 (fiatalok) | 18–44, szigorú korhatár, minden nem, magyar nyelv, ugyanaz a 15 megye | 30 lej | 2026.12.09. 20:03 – 12.15. 18:59 |
 
 A második sorozat Zsolti kérésére indult 2026.12.09-én (a 12.09-i jelentés javaslata alapján), ugyanazzal a hirdetéssel
@@ -46,7 +47,7 @@ A kampányszintű, halmozott számok folytatólagosak; a videó hossza a JSON `k
 | Dátum | Döntés (Zsolti) | Mit figyeljen a napi jelentés |
 |---|---|---|
 | 2026.12.19. | A 12.18-i 1. javaslat elfogadva: a B változat (világos nyitókép) marad a régi mellett, a régit nem állítjuk le, a Meta osztja el őket. A januári emlékeztető kör a B nyitóképével indul. | A két hirdetést továbbra is külön rögzítjük (JSON `hirdetesek` blokk, a „Hirdetések” fülről) és összevetjük; a régi leállítását csak akkor javasoljuk, ha a B tartósan és egyértelműen rosszabb lenne. |
-| 2026.12.19. | A 12.18-i 2. javaslat elfogadva: a 18+ sorozat decemberi keretéből 30–40 lejt átcsoportosítunk a januári emlékeztető rövid videójára (kb. 15–20 mp, álló, feliratos, B nyitóképpel – még el kell készíteni). A keret csökkentése a Hirdetéskezelőben még NEM történt meg. | A 18+ sorozat gyakoriságát (12.18-án 2,64) és a költési ütemet figyeljük; ha a gyakoriság eléri a 3-at, vagy a keret még nincs lejjebb véve, amikor a költés megközelíti a 247 − 40 = 207 lejt, a jelentés jelezze, hogy itt az ideje. Ha a „Hirdetéssorozatok” fülön a 18+ keret megváltozott, a JSON `kampany.koltsegkeret_lej` és `hirdetessorozatok[].koltsegkeret_lej` az új összeget kapja, és az összefoglaló mondja ki. A napi jelentés a kampányon semmit nem módosít. |
+| 2026.12.19. | A 12.18-i 2. javaslat elfogadva: a 18+ sorozat decemberi keretéből 30–40 lejt átcsoportosítunk a januári emlékeztető rövid videójára (kb. 15–20 mp, álló, feliratos, B nyitóképpel – még el kell készíteni). Zsolti kérésére Claude 2026.12.19-én 07:20-kor a Hirdetéskezelőben 247-ről 212 lejre csökkentette a 18+ sorozat élettartam-keretét (akkor 119,57 lej volt elköltve; a maradék 92,43 lej kb. 12,7 napra, napi kb. 7,3 lej). A félretett 35 lej a januári rövid videó kampányáé. | A 12.19-től készülő jelentésekben a 18+ sorozat kerete 212 lej: a JSON `kampany.koltsegkeret_lej` = 242 (212 + a lezárult 18–44 sorozat 30 lejje), a `koltsegkeret_megjegyzes` mondja ki a csökkentést, a `hirdetessorozatok[0].koltsegkeret_lej` = 212. A költési ütemet a 212 lejhez mérjük (az egyenletes ütem a csökkentéstől kezdve: 119,57 lej + 92,43 lej arányosan 12.19. 07:20 és 12.31. 23:59 között). A gyakoriságot (12.18-án 2,64) továbbra is figyeljük. A 30–40 lejes átcsoportosításról szóló javaslatot nem kell megismételni. A napi jelentés a kampányon semmit nem módosít. |
 
 ## Mappák
 
