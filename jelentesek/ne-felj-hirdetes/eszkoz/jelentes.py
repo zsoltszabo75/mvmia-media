@@ -9,6 +9,8 @@
 #   (az 1. oldal és a javaslatoldal kicsúszott a második naptól).
 # Frissítve: 2027-01-01 – a kampány vége utáni (záró) jelentésben az eltelt idő aránya legfeljebb 100%, és a fejléc, valamint
 #   a költségkeret-megjegyzés „lezárult”-at ír a „Hátralévő napok: 0” és a „103,4%” helyett.
+# Frissítve: 2027-01-01 – csak az azonos kampányhoz (kampany_id) tartozó pillanatképeket hasonlítja össze, így a januári kampány
+#   jelentései nulláról indulnak, és a decemberi számok nem torzítják a napi változást.
 # Függőség:   python playwright + Chromium (a PDF nyomtatásához)
 
 import json, sys, os, glob, html, datetime, asyncio
@@ -162,6 +164,8 @@ def betolt(datum=None):
     snaps = [json.load(open(f, encoding='utf-8')) for f in files]
     if datum:
         snaps = [s for s in snaps if s['datum'] <= datum]
+    kid = snaps[-1]['kampany'].get('kampany_id')
+    snaps = [s for s in snaps if s['kampany'].get('kampany_id') == kid]
     return snaps[-1], (snaps[-2] if len(snaps) > 1 else None), snaps
 
 ADDITIV = ['eleres', 'megjelenesek', 'koltes', 'lejatszasok', 'lejatszas_3mp', 'lejatszas_2mp_folyamatos', 'thruplay',

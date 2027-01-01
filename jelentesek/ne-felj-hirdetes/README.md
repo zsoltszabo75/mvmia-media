@@ -11,6 +11,37 @@ Frissítve: 2026.12.19. 07:20 – a 18+ sorozat élettartam-kerete 247-ről 212 
 Frissítve: 2026.12.20. 09:59 – az Audience Network (natív/szalag/közbeiktatott és jutalmazott videó) fiókszinten kizárva (lásd lent: „Döntések”).
 Frissítve: 2026.12.22. – a 12.22-i 4. javaslatra nem fizetett karácsonyi bejegyzés kerül az oldalra dec. 23. 12:00-kor (lásd lent: „Döntések”).
 Frissítve: 2026.12.25. 20:21 – a 18+ sorozat élettartam-kerete 212-ről 202 lejre csökkent; a januári körre így 45 lej jut, kb. 9 napra (lásd lent: „Döntések”).
+Frissítve: 2027.01.01. – létrejött a januári kampány („Ne félj! – januári hajrá – 2027. január”), jan. 3. 18:00 – jan. 15. 21:00; **innentől a „Januári kampány” szakasz az érvényes**, a decemberi részek csak előzmények.
+
+## Januári kampány (2027.01.03–15.)
+
+Zsolti 2027.01.01-jén jóváhagyta (25 000 Ft-os teljes keret, áfával), Claude aznap este hozta létre és tette közzé a Hirdetéskezelőben.
+
+- Kampány: **Ne félj! – januári hajrá – 2027. január** (id 52851771237654), cél: Ismertség, a lehető legnagyobb **elérés**; gyakorisági plafon: 7 naponként legfeljebb 2 megjelenés
+- Összes keret: **280 lej áfa nélkül** (kb. 339 lej áfával); a két sorozat kerete rögzített, a 20%-os keretmegosztás ki van kapcsolva
+- Futás romániai idő szerint: 2027.01.03. 18:00 – 01.15. 21:00 (a fiókban 08:00, illetve 11:00 PST)
+- Mindkét sorozat: ugyanaz a 15 megye, magyar nyelv, szigorú korhatár, minden nem; az Audience Network fiókszinten kizárva
+- Hirdető: Magyar Vaknak Magyar Iskolát Alapítvány, fizető fél: Szabó Zsolt (mint decemberben)
+- Gomb: „További információ” → az eredeti felhívás: https://www.facebook.com/reel/1638588891293872 ; a szöveg a 16., illetve a 17. poszté
+
+| Hirdetéssorozat | Közönség és hely | Keret | Hirdetés | Videó |
+|---|---|---|---|---|
+| Idősebbek – 45+ – Erdély, 15 megye – magyar nyelv (id 52851771237454) | 45+, Facebook; kb. 330–390 ezer fő | 160 lej | Hajrá – idősebbek – videó 16. poszt (id 52851771237854) | 30,6 mp |
+| Fiatalok – 18–34 – Erdély, 15 megye – magyar nyelv (id 52851777296454) | 18–34, Facebook és Instagram (az Instagram-történetek kivételével, mert nincs összekapcsolt Instagram-profil); kb. 210–250 ezer fő | 120 lej | Hajrá – fiatalok – videó 17. poszt (id 52851777296654) | 26,6 mp |
+
+Mindkét hirdetésben két fájl van: a Reels, a Történetek és a beágyazott helyek az álló (9:16), a hírfolyamok és a keresés a 4:5-ös változatot kapják.
+A Meta MI-képei, szövegváltozatai és automatikus korrekciói nincsenek bekapcsolva.
+
+**Január 13.:** mindkét sorozatban az „utolsó napok” videóra váltunk (Zsolti jóváhagyta; a videók már a hirdetési fiókban vannak:
+„Ne félj! utolsó napok – idősebbek / fiatalok”, 9:16 és 4x5). A váltást nem az esti jelentés végzi.
+
+**Az esti jelentésnek:**
+- Az első januári jelentés **2027.01.04-én** készüljön (jan. 2-án és 3-án nem kell: a kampány jan. 3-án 18:00-kor indul).
+- A JSON `kampany` blokkja az új kampányé: `kampany_id` „52851771237654”, `koltsegkeret_lej` 280, `kezdes` 2027-01-03, `vege` 2027-01-15, `video_hossz_mp` 30.6. A generátor 2027.01.01. óta csak az azonos `kampany_id`-jű pillanatképeket hasonlítja össze, így a számok nulláról indulnak.
+- A számok **csak a januári kampányé** legyenek (a kampánylista összesítő sora a decemberit is tartalmazza).
+- A cél most az elérés: az összefoglalóban az elérés, a gyakoriság, az 1000 elért ember ára, a költés üteme (160, illetve 120 lej) és a hivatkozáskattintás legyen elöl; a ThruPlay másodlagos. A két korosztályt külön értékeljük.
+
+## Decemberi kampány (lezárult)
 
 - Kampány: **Ne félj! – kiírásvideó – 2026. december** (id 52846225817254), hirdetési fiók 1411904215722451
 - Hirdetéssorozat: Erdély, 15 megye – magyar nyelv – 18+ · cél: ThruPlay · teljes keret 202 lej (2026.12.25. 20:21-ig 212 lej, 2026.12.19-ig 247 lej, ≈ 300 lej áfával; a feladat szövegében még 247 lej áll, de a 202 lej az érvényes)
