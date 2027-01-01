@@ -1,0 +1,445 @@
+{
+  "datum": "",
+  "rogzitve": "",
+  "megjegyzes_adat": "",
+  "kampany": {
+    "nev": "Ne félj! – januári hajrá – 2027. január",
+    "cim": "„Ne félj!” – januári hajrá",
+    "mod": "eleres",
+    "kampany_id": "52851771237654",
+    "fiok_id": "1411904215722451",
+    "hirdetessorozat": "Erdély, 15 megye, magyar nyelv – 45+ (160 lej) és 18–34 (120 lej)",
+    "hirdetes": "Hajrá – idősebbek – videó 16. poszt; Hajrá – fiatalok – videó 17. poszt",
+    "cel": "elérés (Ismertség)",
+    "licit": "Legnagyobb mennyiség; gyakorisági plafon 7 naponként 2",
+    "koltsegkeret_lej": 280.0,
+    "koltsegkeret_megjegyzes": "160 lej a 45+ és 120 lej a 18–34 sorozat, áfa nélkül",
+    "kezdes": "2027-01-03",
+    "vege": "2027-01-15",
+    "kezdes_pontos": "2027-01-03T18:00",
+    "vege_pontos": "2027-01-15T21:00",
+    "video_hossz_mp": 30.6
+  },
+  "osszesen": {
+    "eleres": 0,
+    "megjelenesek": 0,
+    "gyakorisag": 0,
+    "koltes": 0,
+    "cpm": 0,
+    "lejatszasok": 0,
+    "lejatszas_3mp": 0,
+    "lejatszas_2mp_folyamatos": 0,
+    "thruplay": 0,
+    "p25": 0,
+    "p50": 0,
+    "p75": 0,
+    "p95": 0,
+    "p100": 0,
+    "oldalaktivitas": 0,
+    "reakciok": 0,
+    "hozzaszolasok": 0,
+    "megosztasok": 0,
+    "mentesek": 0,
+    "kattintasok_osszes": 0,
+    "ctr_osszes": 0,
+    "hivatkozas_kattintas": 0
+  },
+  "megyek": [
+    {
+      "nev": "Harghita",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Mureș",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Covasna",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Bihor",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Satu Mare",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Cluj",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Sălaj",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Brașov",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Arad",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Maramureș",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Timiș",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Alba",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Hunedoara",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Bistrița-Năsăud",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    },
+    {
+      "nev": "Sibiu",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "lejatszas_3mp": 0
+    }
+  ],
+  "kor_nem": [
+    {
+      "kor": "18–24",
+      "nem": "Nő",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "18–24",
+      "nem": "Férfi",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "25–34",
+      "nem": "Nő",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "25–34",
+      "nem": "Férfi",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "35–44",
+      "nem": "Nő",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "35–44",
+      "nem": "Férfi",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "45–54",
+      "nem": "Nő",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "45–54",
+      "nem": "Férfi",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "55–64",
+      "nem": "Nő",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "55–64",
+      "nem": "Férfi",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "65+",
+      "nem": "Nő",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    },
+    {
+      "kor": "65+",
+      "nem": "Férfi",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "thruplay": 0,
+      "koltes": 0
+    }
+  ],
+  "elhelyezes": [
+    {
+      "nev": "Facebook-hírfolyam (mobil)",
+      "megjelenesek": 0,
+      "thruplay": 0,
+      "koltes": 0,
+      "p100": 0
+    },
+    {
+      "nev": "Facebook Reels",
+      "megjelenesek": 0,
+      "thruplay": 0,
+      "koltes": 0,
+      "p100": 0
+    },
+    {
+      "nev": "Facebook-hírfolyam (asztali)",
+      "megjelenesek": 0,
+      "thruplay": 0,
+      "koltes": 0,
+      "p100": 0
+    },
+    {
+      "nev": "Egyéb Facebook (Történetek, reel in-stream, Marketplace, profil, keresés)",
+      "megjelenesek": 0,
+      "thruplay": 0,
+      "koltes": 0,
+      "p100": 0
+    },
+    {
+      "nev": "Instagram (hírfolyam, Reels, egyéb)",
+      "megjelenesek": 0,
+      "thruplay": 0,
+      "koltes": 0,
+      "p100": 0
+    }
+  ],
+  "orak_fiokido": [
+    {
+      "ora": 0,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 1,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 2,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 3,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 4,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 5,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 6,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 7,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 8,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 9,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 10,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 11,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 12,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 13,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 14,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 15,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 16,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 17,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 18,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 19,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 20,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 21,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 22,
+      "megjelenesek": 0
+    },
+    {
+      "ora": 23,
+      "megjelenesek": 0
+    }
+  ],
+  "fiok_ido_eltolas_ora": 10,
+  "osszefoglalo": "",
+  "javaslatok": [
+    {
+      "cim": "",
+      "szoveg": ""
+    }
+  ],
+  "hirdetessorozatok": [
+    {
+      "nev": "Idősebbek – 45+ – Erdély, 15 megye – magyar nyelv",
+      "rovid": "45 év felett",
+      "allapot": "",
+      "koltsegkeret_lej": 160.0,
+      "koltes": 0,
+      "megjelenesek": 0,
+      "eleres": 0,
+      "hivatkozas_kattintas": 0,
+      "thruplay": 0,
+      "kezdes": "2027-01-03",
+      "vege": "2027-01-15"
+    },
+    {
+      "nev": "Fiatalok – 18–34 – Erdély, 15 megye – magyar nyelv",
+      "rovid": "18–34 évesek",
+      "allapot": "",
+      "koltsegkeret_lej": 120.0,
+      "koltes": 0,
+      "megjelenesek": 0,
+      "eleres": 0,
+      "hivatkozas_kattintas": 0,
+      "thruplay": 0,
+      "kezdes": "2027-01-03",
+      "vege": "2027-01-15"
+    }
+  ],
+  "hirdetesek": [
+    {
+      "nev": "Hajrá – idősebbek – videó 16. poszt",
+      "hirdetessorozat": "45+",
+      "allapot": "",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "thruplay": 0,
+      "hivatkozas_kattintas": 0
+    },
+    {
+      "nev": "Hajrá – fiatalok – videó 17. poszt",
+      "hirdetessorozat": "18–34",
+      "allapot": "",
+      "megjelenesek": 0,
+      "eleres": 0,
+      "koltes": 0,
+      "thruplay": 0,
+      "hivatkozas_kattintas": 0
+    }
+  ]
+}

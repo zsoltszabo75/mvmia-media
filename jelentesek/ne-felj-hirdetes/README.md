@@ -35,11 +35,15 @@ A Meta MI-képei, szövegváltozatai és automatikus korrekciói nincsenek bekap
 **Január 13.:** mindkét sorozatban az „utolsó napok” videóra váltunk (Zsolti jóváhagyta; a videók már a hirdetési fiókban vannak:
 „Ne félj! utolsó napok – idősebbek / fiatalok”, 9:16 és 4x5). A váltást nem az esti jelentés végzi.
 
-**Az esti jelentésnek:**
-- Az első januári jelentés **2027.01.04-én** készüljön (jan. 2-án és 3-án nem kell: a kampány jan. 3-án 18:00-kor indul).
-- A JSON `kampany` blokkja az új kampányé: `kampany_id` „52851771237654”, `koltsegkeret_lej` 280, `kezdes` 2027-01-03, `vege` 2027-01-15, `video_hossz_mp` 30.6. A generátor 2027.01.01. óta csak az azonos `kampany_id`-jű pillanatképeket hasonlítja össze, így a számok nulláról indulnak.
-- A számok **csak a januári kampányé** legyenek (a kampánylista összesítő sora a decemberit is tartalmazza).
-- A cél most az elérés: az összefoglalóban az elérés, a gyakoriság, az 1000 elért ember ára, a költés üteme (160, illetve 120 lej) és a hivatkozáskattintás legyen elöl; a ThruPlay másodlagos. A két korosztályt külön értékeljük.
+**Az esti jelentés (új feladat: „Ne félj! januári hajrá – esti jelentés”, 2027.01.01. óta; a decemberi feladatokat kiváltja):**
+- Minden este 19:33-kor indul, **2027.01.04-től 01.15-ig**, a záró jelentés **01.16-án** készül.
+- Adatok: a Hirdetéskezelő „Hirdetéssorozatok” és „Hirdetések” füle, a januári kampányra szűrve:
+  `…/adsmanager/manage/adsets?act=1411904215722451&date=2027-01-02_<holnap>&selected_campaign_ids=52851771237654`.
+  Így a két korosztály külön sorban, a kampány összesen pedig az összesítő sorban látszik; a decemberi kampány számai nem keverednek bele.
+- Adatfájl: az első jelentés az `eszkoz/januar-sablon.json` szerkezetéből indul (minden szám 0 benne, ki kell tölteni), a későbbiek az előző napi fájlból. A `kampany.mod` = „eleres” kapcsolja be a januári oldalképet.
+- A cél most az elérés: az összefoglalóban az elérés, a gyakoriság, az 1000 elért ember ára, a költés üteme (160, illetve 120 lej) és a felhívásra kattintók száma legyen elöl; a ThruPlay másodlagos. A két korosztályt külön értékeljük.
+- A generátor csak az azonos `kampany_id`-jű napokat hasonlítja össze, ezért a számok nulláról indulnak.
+- Ha a januári 13-i váltás után több hirdetés van egy sorozatban, a `hirdetesek` blokkban mindegyik külön szerepeljen.
 
 ## Decemberi kampány (lezárult)
 

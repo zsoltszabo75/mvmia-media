@@ -11,6 +11,9 @@
 #   a költségkeret-megjegyzés „lezárult”-at ír a „Hátralévő napok: 0” és a „103,4%” helyett.
 # Frissítve: 2027-01-01 – csak az azonos kampányhoz (kampany_id) tartozó pillanatképeket hasonlítja össze, így a januári kampány
 #   jelentései nulláról indulnak, és a decemberi számok nem torzítják a napi változást.
+# Frissítve: 2027-01-01 – „elérés” mód a januári hajrához (a JSON-ban kampany.mod = "eleres"): saját cím (kampany.cim), az elérés,
+#   a gyakoriság és a hivatkozáskattintás van elöl, külön oldal a két korosztálynak, és a költés üteme a kampány pontos
+#   kezdetéhez és végéhez igazodik (kampany.kezdes_pontos, vege_pontos). A decemberi jelentések kimenete változatlan.
 # Függőség:   python playwright + Chromium (a PDF nyomtatásához)
 
 import json, sys, os, glob, html, datetime, asyncio
@@ -129,13 +132,16 @@ def progress(spent, budget, day_frac, w=640, h=58):
     out.append('</svg>')
     return ''.join(out)
 
-def line_cum(points, ideal, w=640, h=200):
+def line_cum(points, ideal, w=640, h=200, start=None):
     """points: [(dátum, halmozott költés)], ideal: [(dátum, ideális halmozott költés)] – egy tengely, két vonal"""
     allv = [v for _, v in points] + [v for _, v in ideal] + [1]
     max_v = max(allv) * 1.1
     pl, pb, pt, pr = 44, 26, 12, 12
     n = max(len(ideal), len(points), 2)
     ph, pw = h - pb - pt, w - pl - pr
+    nap_ix = lambda dt, i: (datetime.date.fromisoformat(dt) - start).days if start else i
+    if start:
+        n = max([nap_ix(a, 0) for a, _ in points + ideal]) + 1
     X = lambda i: pl + pw * i / (n - 1)
     Y = lambda v: pt + ph - ph * v / max_v
     out = [f'<svg viewBox="0 0 {w} {h}" width="100%" role="img">']
@@ -144,12 +150,12 @@ def line_cum(points, ideal, w=640, h=200):
         out.append(f'<line x1="{pl}" x2="{w - pr}" y1="{Y(gv):.1f}" y2="{Y(gv):.1f}" stroke="{C["grid"]}"/>')
         out.append(f'<text x="{pl - 6}" y="{Y(gv) + 4:.1f}" text-anchor="end" class="ax">{hu_szam(gv)}</text>')
     def path(pts, col, dash=''):
-        d = ' '.join(f'{"M" if i == 0 else "L"}{X(i):.1f},{Y(v):.1f}' for i, (_, v) in enumerate(pts))
+        d = ' '.join(f'{"M" if i == 0 else "L"}{X(nap_ix(a, i)):.1f},{Y(v):.1f}' for i, (a, v) in enumerate(pts))
         return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="2" {dash} stroke-linejoin="round"/>'
     out.append(path(ideal, C['ink2'], 'stroke-dasharray="5 4"'))
     out.append(path(points, C['s1']))
-    for i, (_, v) in enumerate(points):
-        out.append(f'<circle cx="{X(i):.1f}" cy="{Y(v):.1f}" r="4" fill="{C["s1"]}" stroke="#fff" stroke-width="2"/>')
+    for i, (a, v) in enumerate(points):
+        out.append(f'<circle cx="{X(nap_ix(a, i)):.1f}" cy="{Y(v):.1f}" r="4" fill="{C["s1"]}" stroke="#fff" stroke-width="2"/>')
     for i, (dt, _) in enumerate(ideal):
         if i % max(1, n // 8) == 0 or i == n - 1:
             out.append(f'<text x="{X(i):.1f}" y="{h - 8}" text-anchor="middle" class="ax">{dt[8:10]}.</text>')
@@ -235,6 +241,11 @@ def epit(d, p, snaps):
     budget = k['koltsegkeret_lej']
     day_frac = min(1, ((ma - start).days + 0.85) / ossz_nap)  # a jelentés este 20 órakor készül
     lezarult = ma > vege
+    eleres_mod = k.get('mod') == 'eleres'
+    if k.get('kezdes_pontos'):
+        kp, vp = (datetime.datetime.fromisoformat(k[x]) for x in ('kezdes_pontos', 'vege_pontos'))
+        arany = lambda nap: max(0, min(1, (datetime.datetime.combine(nap, datetime.time(19, 35)) - kp) / (vp - kp)))
+        day_frac = arany(ma)
     napi_cel = (budget - o['koltes']) / hatra if hatra else 0
     vh = k.get('video_hossz_mp', 0)
 
@@ -255,10 +266,22 @@ def epit(d, p, snaps):
         kpi(hu_szam(o['gyakorisag'], 2), 'gyakoriság (megjelenés/fő)'),
         kpi(szazalek(o['thruplay'], o['megjelenesek'], 1), 'ThruPlay-arány'),
     ])
+    ezer = lambda x: lej(1000 * x['koltes'] / x['eleres']) if x.get('eleres') else '–'
+    if eleres_mod:
+        kpis = ''.join([
+            kpi(hu_szam(o['eleres']), 'elért ember', plus(n['eleres'])),
+            kpi(hu_szam(o['gyakorisag'], 2), 'gyakoriság (megjelenés/fő)'),
+            kpi(hu_szam(o.get('hivatkozas_kattintas', 0)), 'kattintás a felhívásra', plus(n.get('hivatkozas_kattintas', 0))),
+            kpi(lej(o['koltes']), 'elköltve', plus(n['koltes'], lej)),
+            kpi(hu_szam(o['megjelenesek']), 'megjelenés', plus(n['megjelenesek'])),
+            kpi(ezer(o), '1000 elért ember ára'),
+            kpi(lej(o['cpm']), 'CPM (1000 megjelenés)'),
+            kpi(hu_szam(o['thruplay']), 'ThruPlay (≥ 15 mp nézés)', plus(n['thruplay'])),
+        ])
 
     # 1. oldal
     s = [f'<section class="page"><div class="band"><div class="note" style="color:#9fc7b6">MVMIA – Facebook-hirdetés napi jelentése</div>'
-         f'<h1>„Ne félj!” – kiírásvideó</h1><div class="meta">{datum_hu(d["datum"])} · rögzítve: {esc(d.get("rogzitve", ""))} · '
+         f'<h1>{esc(k.get("cim", "„Ne félj!” – kiírásvideó"))}</h1><div class="meta">{datum_hu(d["datum"])} · rögzítve: {esc(d.get("rogzitve", ""))} · '
          f'{(f"a kampány lezárult ({ossz_nap} nap)" if lezarult else f"{eltelt}. nap a {ossz_nap}-ból")} · {esc(k["hirdetessorozat"])}</div><div class="tri"><i></i><i></i><i></i></div></div>',
          f'<div class="kpis">{kpis}</div>',
          f'<h2>A nap röviden</h2><div class="box">{esc(d.get("osszefoglalo", ""))}</div>',
@@ -269,7 +292,10 @@ def epit(d, p, snaps):
     if len(snaps) > 1:
         pts = [(x['datum'], x['osszesen']['koltes']) for x in snaps if x['datum'] <= d['datum']]
         ideal = [((start + datetime.timedelta(days=i)).isoformat(), budget * (i + 1) / ossz_nap) for i in range(ossz_nap)]
-        s.append(f'<h3>Halmozott költés (kék) és az egyenletes ütem (szaggatott), lej</h3>{line_cum(pts, ideal)}')
+        if k.get('kezdes_pontos'):
+            pts = [(k['kezdes'], 0)] + [x for x in pts if x[0] > k['kezdes']]
+            ideal = [(k['kezdes'], 0)] + [(a, budget * arany(datetime.date.fromisoformat(a))) for a, _ in ideal[1:]]
+        s.append(f'<h3>Halmozott költés (kék) és az egyenletes ütem (szaggatott), lej</h3>{line_cum(pts, ideal, start=start if k.get("kezdes_pontos") else None)}')
         tp = []
         prev = None
         for x in snaps:
@@ -288,6 +314,30 @@ def epit(d, p, snaps):
     if len(snaps) == 1:
         s.append(napszak)
     s.append('</section>')
+
+    # januári hajrá: külön oldal a két korosztálynak
+    if eleres_mod:
+        s.append('<section class="page"><h2>A két korosztály</h2><table><tr><th>Mutató</th>' + ''.join(f'<th class="n">{esc(a["rovid"])}</th>' for a in d['hirdetessorozatok']) + '</tr>')
+        elozo = {a['nev']: a for a in (p or {}).get('hirdetessorozatok', [])}
+        for lab, fn in [('Elért ember', lambda a: hu_szam(a['eleres'])),
+                        ('– az előző jelentés óta', lambda a: '–' if a['nev'] not in elozo else '+' + hu_szam(a['eleres'] - elozo[a['nev']]['eleres'])),
+                        ('Megjelenés', lambda a: hu_szam(a['megjelenesek'])),
+                        ('Gyakoriság (megjelenés/fő)', lambda a: hu_szam(a['megjelenesek'] / a['eleres'], 2) if a['eleres'] else '–'),
+                        ('1000 elért ember ára', ezer),
+                        ('Kattintás a felhívásra', lambda a: hu_szam(a.get('hivatkozas_kattintas', 0))),
+                        ('ThruPlay (≥ 15 mp nézés)', lambda a: hu_szam(a.get('thruplay', 0))),
+                        ('Elköltve / keret', lambda a: f'{lej(a["koltes"])} / {lej(a["koltsegkeret_lej"], 0)}'),
+                        ('Állapot', lambda a: esc(a['allapot']))]:
+            s.append(f'<tr><td>{lab}</td>' + ''.join(f'<td class="n">{fn(a)}</td>' for a in d['hirdetessorozatok']) + '</tr>')
+        s.append('</table>')
+        for a in d['hirdetessorozatok']:
+            s.append(f'<h3>{esc(a["rovid"])} – a {lej(a["koltsegkeret_lej"], 0)}es keret</h3>{progress(a["koltes"], a["koltsegkeret_lej"], day_frac)}')
+        if len(snaps) > 1:
+            sor, prev = [], None
+            for x in snaps:
+                sor.append((x['datum'][5:].replace('-', '.') + '.', x['osszesen']['eleres'] - (prev['osszesen']['eleres'] if prev else 0), None)); prev = x
+            s.append(f'<h2>Új elért emberek jelentésenként</h2>{hbar(sor[-13:], color=C["s1"])}')
+        s.append('</section>')
 
     # 2. oldal – videó
     fun = [('Lejátszás elindult', o['lejatszasok'], None),
@@ -337,8 +387,9 @@ def epit(d, p, snaps):
 
     # 4. oldal – (napszak) + javaslatok
     if len(snaps) > 1:
-        s.append('<section class="page">' + tp_chart + napszak + '</section>')
-    s.append('<section class="page">')
+        s.append('<section class="page">' + ('' if eleres_mod else tp_chart) + napszak + ('' if eleres_mod else '</section>'))
+    if not (eleres_mod and len(snaps) > 1):
+        s.append('<section class="page">')
     s.append('<h2>Javaslatok</h2>')
     for j in d.get('javaslatok', []):
         s.append(f'<div class="rec"><b>{esc(j["cim"])}</b><br>{esc(j["szoveg"])}</div>')
