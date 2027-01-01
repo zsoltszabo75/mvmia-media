@@ -7,6 +7,8 @@
 # Használat:  python3 jelentes.py [ÉÉÉÉ-HH-NN]      (alapértelmezés: a legfrissebb adatfájl)
 # Frissítve: 2026-12-08 – a „ThruPlay jelentésenként” grafikon és a napszak külön oldalra került, a javaslatok saját oldalon
 #   (az 1. oldal és a javaslatoldal kicsúszott a második naptól).
+# Frissítve: 2027-01-01 – a kampány vége utáni (záró) jelentésben az eltelt idő aránya legfeljebb 100%, és a fejléc, valamint
+#   a költségkeret-megjegyzés „lezárult”-at ír a „Hátralévő napok: 0” és a „103,4%” helyett.
 # Függőség:   python playwright + Chromium (a PDF nyomtatásához)
 
 import json, sys, os, glob, html, datetime, asyncio
@@ -227,7 +229,8 @@ def epit(d, p, snaps):
     eltelt = min(ossz_nap, (ma - start).days + 1)
     hatra = max(0, (vege - ma).days)
     budget = k['koltsegkeret_lej']
-    day_frac = ((ma - start).days + 0.85) / ossz_nap  # a jelentés este 20 órakor készül
+    day_frac = min(1, ((ma - start).days + 0.85) / ossz_nap)  # a jelentés este 20 órakor készül
+    lezarult = ma > vege
     napi_cel = (budget - o['koltes']) / hatra if hatra else 0
     vh = k.get('video_hossz_mp', 0)
 
@@ -252,12 +255,13 @@ def epit(d, p, snaps):
     # 1. oldal
     s = [f'<section class="page"><div class="band"><div class="note" style="color:#9fc7b6">MVMIA – Facebook-hirdetés napi jelentése</div>'
          f'<h1>„Ne félj!” – kiírásvideó</h1><div class="meta">{datum_hu(d["datum"])} · rögzítve: {esc(d.get("rogzitve", ""))} · '
-         f'{eltelt}. nap a {ossz_nap}-ból · {esc(k["hirdetessorozat"])}</div><div class="tri"><i></i><i></i><i></i></div></div>',
+         f'{(f"a kampány lezárult ({ossz_nap} nap)" if lezarult else f"{eltelt}. nap a {ossz_nap}-ból")} · {esc(k["hirdetessorozat"])}</div><div class="tri"><i></i><i></i><i></i></div></div>',
          f'<div class="kpis">{kpis}</div>',
          f'<h2>A nap röviden</h2><div class="box">{esc(d.get("osszefoglalo", ""))}</div>',
          f'<h2>Költségkeret</h2>{progress(o["koltes"], budget, day_frac)}',
          f'<p class="note">Teljes keret: {lej(budget, 0)} ({esc(k.get("koltsegkeret_megjegyzes", ""))}), {k["kezdes"].replace("-", ".")}.–{k["vege"].replace("-", ".")}. '
-         f'Hátralévő napok: {hatra}; a maradék kerethez napi átlag kb. {lej(napi_cel)} tartozik. Licit: {esc(k["licit"])}, cél: {esc(k["cel"])}.</p>']
+         + (f'A kampány lezárult; a keretből {lej(budget - o["koltes"])} maradt el nem költve. ' if lezarult else f'Hátralévő napok: {hatra}; a maradék kerethez napi átlag kb. {lej(napi_cel)} tartozik. ') +
+         f'Licit: {esc(k["licit"])}, cél: {esc(k["cel"])}.</p>']
     if len(snaps) > 1:
         pts = [(x['datum'], x['osszesen']['koltes']) for x in snaps if x['datum'] <= d['datum']]
         ideal = [((start + datetime.timedelta(days=i)).isoformat(), budget * (i + 1) / ossz_nap) for i in range(ossz_nap)]
